@@ -14,4 +14,3 @@ Creating customers, Vendors and Car registration with CRS.
 localhost/swagger.html
 
 ## Domain Modal
-![](file:///home/srinivasn/Pictures/Screenshot%20from%202019-10-22%2016-01-34.png)
