@@ -13,4 +13,5 @@ Creating customers, Vendors and Car registration with CRS.
 ## API
 localhost/swagger.html
 
-## ER-![](https://github.com/satyamnvv/CarRentalSystem/blob/master/Documents/profile-service/profile-service-ER.png) Modal
+## ER-Model
+![](https://github.com/satyamnvv/CarRentalSystem/blob/master/Documents/profile-service/profile-service-ER.png) 
