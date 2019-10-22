@@ -1,4 +1,4 @@
-# auth-service
+## Description
 This service helps to authenticate the Car Rental System(CRS) Users. Grants the token in order to access the protected resources.
 
 ## Tech
