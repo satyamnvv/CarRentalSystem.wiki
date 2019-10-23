@@ -24,7 +24,7 @@ User token can be validated.
 
 ## Db Modal:
    
-
+![](https://github.com/satyamnvv/CarRentalSystem/blob/master/Documents/auth-service/AuthServiceERD.png)
 
 
 
