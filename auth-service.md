@@ -1,5 +1,5 @@
 ## Description
-This service helps to authenticate the Car Rental System(CRS) Users. Grants the token in order to access the protected resources.
+This service helps to authenticate the Car Rental System(CRS) Users. Provides the token which helps in accessing protected resources.
 
 ## Tech
 Java8,
@@ -14,14 +14,16 @@ The purpose of this document is to give a detailed description of the requiremen
 development of auth-service for Car Rental System.
 
 ## Scope
-Provides signup for the Users. Once user is signed in, he could be able to login into the CRS. Basically provides an api to identify the 'who loggedin', 'what he can access'
+Provides signup for the Customers and Vendors. Once user is signed up, he will be able to login into the Car Rental System.
+User token can be invalidated (User logout).
+Can get new accessToken in case of expiry using refreshToken.
+User token can be validated.
 
 ## API
-   http://localhost/auth-service/swagger.html
+   http://localhost:8096/auth-service/swagger.html
 
 ## Db Modal:
    
-![](file:///home/manikanthg/Pictures/AuthServiceERD.png)
 
 
 
