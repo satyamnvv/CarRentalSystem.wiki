@@ -1,4 +1,5 @@
 ### High level architecture & Design
+![](https://github.com/satyamnvv/CarRentalSystem/blob/master/Documents/archi1.png)
 ### Detail the various components of the application
 **Search Service:**
 This service provides APIs for the customer to perform below functionalities:
@@ -31,3 +32,24 @@ It also provides APIs for sign-up new customer and new vendor.
 
 **Logging Service**
 Every Service will write log messages to JMS queue and Logging Service will get those messages and stores in files.
+**Tech stack**
+        ◦ Java 8
+        ◦ Deployment  with Java8 and Java 12
+        ◦ Spring and Spring boot modules(latest)
+            ▪ web
+            ▪ Data-JPA
+            ▪ Spring security
+            ▪ embeded tomcat
+        ◦ Docker (latest)
+        ◦ Kubernetes(Google cloud)
+        ◦ Mysql 8.0
+        ◦ Swagger API
+        ◦ Junit( Mockito ) 
+        ◦ Spring Test frame work
+
+**Identify the learning involved**
+    • Spring Security, Spring cloud
+    • Docker 
+    • Kubernetes(Google cloud)
+    • Swagger API
+    • REST API Design
