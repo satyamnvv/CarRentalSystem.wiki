@@ -15,3 +15,6 @@ localhost/swagger.html
 
 ## ER-Model
 ![](https://github.com/satyamnvv/CarRentalSystem/blob/master/Documents/profile-service/profile-service-ER.png) 
+
+## Components & Interactions :
+![](https://github.com/satyamnvv/CarRentalSystem/blob/master/Documents/profile-service/components__diagram.png)
