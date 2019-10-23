@@ -21,7 +21,7 @@ Provides signup for the Users. Once user is signed in, he could be able to login
 
 ## Db Modal:
    
-
+![](file:///home/manikanthg/Pictures/AuthServiceERD.png)
 
 
 
