@@ -46,7 +46,7 @@ Vendor
   * Profile Service
   * Fare Service
   * Authentication Service
-  * Registration Service
+  * Reporting Service
 
 ## Out Scope
    * Payment Service
