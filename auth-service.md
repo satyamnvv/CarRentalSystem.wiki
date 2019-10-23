@@ -20,7 +20,7 @@ Can get new accessToken in case of expiry using refreshToken.
 User token can be validated.
 
 ## API
-   http://localhost:8096/auth-service/swagger.html
+   http://34.70.139.10:8096/auth-service/swagger.html
 
 ## Db Modal:
    
